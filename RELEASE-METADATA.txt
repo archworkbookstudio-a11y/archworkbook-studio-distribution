@@ -1,0 +1,13 @@
+ARCHWORKBOOK Studio preliminary distribution
+Status: preliminary / verification required before commercial launch
+Internal version: 1.0.0
+Windows release tag: v0.1.9-rc3
+Android build commit: 8a742ff3d795f875b70a4436a2d7a6e74e5de971
+Android package: studio.archworkbook.app
+Android architecture: arm64-v8a (APK universal container; not all CPU architectures demonstrated)
+Web application: https://app.archworkbook.com
+
+Files and SHA-256:
+ARCHWORKBOOK-Studio-1.0.0-arm64-universal.apk  370969536613B75C44347E423E9A077FFF1F58EB28F29A71482721EA765C7D65
+ARCHWORKBOOK.Studio_1.0.0_x64_en-US.msi  89E55B83C098806D4A79C3A466953F3284D8D0C29DB267C0B91E0DBFCD9E0C65
+ARCHWORKBOOK.Studio_1.0.0_x64-setup.exe  135D3E238B2FA5C31BBDCBFC926D2154060D1DA6A4EF1CF9D43BE39BADE58F89
